@@ -7,7 +7,7 @@ require (
 	github.com/ThreeDotsLabs/watermill-nats/v2 v2.2.0
 	github.com/dentech-floss/logging v0.6.2
 	github.com/dentech-floss/watermill-googlecloud-http v0.1.5
-	github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.2
+	github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.3
 	github.com/nats-io/nats-server/v2 v2.15.3
 	github.com/nats-io/nats.go v1.56.0
 	github.com/voi-oss/watermill-opentelemetry v0.1.3

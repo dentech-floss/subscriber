@@ -16,8 +16,8 @@ github.com/dentech-floss/logging v0.6.2 h1:XOUlUDFJBQDxsuF4fNmbRnlNQ8V5zw7qqecBe
 github.com/dentech-floss/logging v0.6.2/go.mod h1:cnNbNymjnek4EaXqhKuA5y3izMozEpMslfTz7xTn9Wg=
 github.com/dentech-floss/watermill-googlecloud-http v0.1.5 h1:7BOe1VEDfGFH63cCP6IwvAqoERu2gDz5CsWDmdOevJI=
 github.com/dentech-floss/watermill-googlecloud-http v0.1.5/go.mod h1:Ex7o6MczE0+8vrR3DTYE/RFJl6puvbFTbsx5wxk8CPE=
-github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.2 h1:CrKBLfmfg4kQv9khoI3RYdbLCh/8o2VoifcaHBgBYt8=
-github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.2/go.mod h1:E+GYTqafymfwj7z0Y0fSNGoo1rRP4S3KbR6qF0XAmNE=
+github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.3 h1:DSbuAsgjF2byAgJwTmbI9vH22P0vYdbSpRDCH61Oz9k=
+github.com/dentech-floss/watermill-opentelemetry-go-extra v0.1.3/go.mod h1:OPCB4aIR/CEX+xLmXH25yxTdex2IIy+Eo0TpiS/JS3s=
 github.com/felixge/httpsnoop v1.0.4 h1:NFTV2Zj1bL4mc9sqWACXbQFVBBg2W3GPvqp8/ESS2Wg=
 github.com/felixge/httpsnoop v1.0.4/go.mod h1:m8KPJKqk1gH5J9DgRY2ASl2lWCfGKXixSwevea8zH2U=
 github.com/go-logr/logr v1.2.2/go.mod h1:jdQByPbusPIv2/zmleS9BjJVeZ6kBagPoEUsqbVz/1A=
